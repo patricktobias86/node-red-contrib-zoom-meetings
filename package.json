@@ -38,7 +38,7 @@
     "axios": "^1.7.2"
   },
   "devDependencies": {
-    "node-red": "^0.18.4",
+    "node-red": "^4.1.8",
     "node-red-node-test-helper": "^0.1.8",
     "mocha": "^10.2.0",
     "nock": "^13.4.0"
