@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "node-red": "^0.18.4",
-    "node-red-node-test-helper": "^0.1.8",
+    "node-red-node-test-helper": "^0.3.6",
     "mocha": "^10.2.0",
     "nock": "^13.4.0"
   },
